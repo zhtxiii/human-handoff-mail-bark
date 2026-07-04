@@ -1,0 +1,7 @@
+interface:
+  display_name: "Human Handoff"
+  short_description: "Email a human, ring phone, wait for reply"
+  default_prompt: "Use $human-handoff-mail-bark to ask me for human help by email, ring my phone, and wait for my reply."
+
+policy:
+  allow_implicit_invocation: true
